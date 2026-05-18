@@ -1,0 +1,685 @@
+<!DOCTYPE html><html lang="en">
+  <link href="style.css" rel="stylesheet" >
+  <head>
+    <title>SANATAN DHARM</title>
+  </head>
+
+<style>
+  
+.accordion {
+  grid-column: 4/7;
+  grid-row: 3/4;
+ }
+
+ .home_group1{
+  display: flex;
+  justify-content: space-evenly;
+  margin-bottom: 20px;
+   }
+
+ .home_important{
+  width: 35px;
+  stroke: green;
+  fill: white;
+  }
+
+.home_population{
+  font-size: 28px;
+  background: rgb(241, 131, 88);
+  border: 5px solid black;
+  border-radius: 10px;
+  text-decoration: none;
+  }
+
+ .home_billion,
+ .home_group2{
+   display: flex;
+   justify-content: space-between;
+   margin: 10px 10px;
+  }
+
+  .home_ol,
+  .hidden-box{
+   margin-left: 20px;
+   margin-bottom: 20px;
+  }
+
+  .open .hidden-box{
+    display: block;
+  }
+
+.hidden-box{
+  display: none;
+}
+
+  .home_arrow {
+  width: 15px;
+   stroke: rgb(9, 34, 227);
+  }
+  
+  .home_btn {
+    cursor: pointer;
+    background: 1px yellow;
+    border-radius: 25px;
+  }
+
+
+.carousel {
+ grid-column: 1/7;
+ grid-row: 6/7;
+ background-color: green;
+ width: 600px;
+ height: 200px;
+ border-radius: 10px;
+ display: flex;
+ padding-left: 50px;
+ position: relative;
+ margin-bottom: 100px;
+ }
+
+ .home_hanuman-img, #homeGanesh, #homeKali, #homeRam, #homeBrahma{
+  border-radius: 10px;
+  transform: scale(1.25);
+  position: absolute;
+  box-shadow: 5px 5px 15px rgba(255, 0, 0, 0.49);
+  
+   }
+
+  
+  .home_om, .home_st, .home_god, .home_map, .home_population,
+  .home_aksardham, .home_angkor,.home_hanuman-img, #home_Shiv,
+  #homeGanesh, #homeKali, #homeRam, #homeBrahma, .home_ol, .hidden-box {
+    cursor: pointer;
+     }
+
+ .home_hanuman-text{
+  display: flex;
+  flex-direction: column;
+  color:white;
+  font-family: arial;
+   padding: 20px 30px 20px 200px;
+  justify-content: center;
+  gap: 10px;
+  line-height: 20px;
+  font-style: italic;
+     }
+
+     #homeGaneshText, #homeKaliText, #homeRamText, #homeBrahmaText  {
+  display: none;
+  flex-direction: column;
+  color:white;
+  font-family: arial;
+   padding: 20px 30px 20px 200px;
+  justify-content: center;
+  gap: 10px;
+  line-height: 20px;
+  font-style: italic;
+     }
+
+     .home_text2{
+width: 140px;
+text-decoration: none;
+border-radius: 5px;
+     }
+
+  .home_arrow2{
+ position: absolute;
+ border-radius: 50%;
+ height: 25px;
+ width: 25px;
+ left: 0;
+ top: 50%;
+ transform: translate(-50%, -50%);
+ cursor: pointer;
+   }
+
+  .home_arrow3{
+position: absolute;
+border-radius: 50%;
+height: 25px;
+width: 25px;
+right: 0;
+top: 50%;
+transform: translate(50%, -50%);
+ cursor: pointer;
+  }
+   
+.home_arroww {
+height: 20px;
+background-color: white;
+border-radius: 50%;
+ }
+ 
+.dots{
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  bottom:-50px;
+  left: 260px;
+  align-items: center;
+  
+  }
+
+.dot{
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+}
+
+.dot--fill{
+  background-color:teal;
+}
+
+.pagination {
+  grid-column: 1/7;
+  grid-row: 14/15;
+  margin: 50px 0px;
+  display: flex;
+  gap: 50px;
+  font-family: arial;
+align-items: center;
+}
+
+.pagination_button{
+  width: 36px;
+  height: 36px;
+border-radius: 50%;
+border: 1px solid rgb(139, 142, 142);
+background: rgb(241, 131, 88);
+cursor: pointer;
+color: black;
+}
+
+.pagination_arrow{
+  box-sizing: 20px;
+ color: teal;
+}
+
+.page{
+  display: flex;
+  text-decoration: none;
+  border-radius: 50%; 
+  align-items: center;
+  justify-content: center;  
+  width: 50px;
+  height: 50px;
+       
+  }
+  
+.pagination_button:hover{
+  border: 1px solid teal;
+  background: teal;
+  border-radius: 50%; 
+  text-decoration: none;
+  }
+
+  .pagination .page:link,
+  .pagination .page:visited{
+    color: black;
+    width: 25px;
+    height: 25px;
+      }
+
+
+  .pagination_arrow:hover,
+  .pagination_arrow:active,
+  .pagination .page:hover,
+  .pagination .page:active{
+    background-color: teal;
+    color: white;
+   
+  }
+
+.page:link{
+  width: 35px;
+  border-radius: 50%;
+}
+
+
+table{
+  margin-top: 25px;
+  width: 1200px;
+  background-color: pink;
+  grid-column: 1/7;
+  grid-row: 8/13;
+  border: 1px solid blue;
+  border-radius: 2px;
+  font: 20px;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+  }
+
+th, td{
+  border: 1px solid blue;
+  padding: 16px 24px;
+  text-align: left;
+  color: black;
+ }
+
+thead th{
+  background-color: teal;
+  color: white;
+  width: 12.5%;
+  }
+
+tbody tr:nth-child(odd){
+  background-color: rgb(247, 243, 243);
+  }
+
+  tbody tr:nth-child(even){
+  background-color: rgb(204, 200, 200);
+  }
+
+</style>
+
+
+
+  <body class="home_body">
+
+       <div class="home_om">
+               
+           <img
+        class="home_img"
+        src="img/om.jpg"
+        alt="OM"
+        width="100px"
+        height="100px"
+      />
+    </div>
+
+    <h1 class="home_ultimate">SANATAN DHARM - THE ULTIMATE TRUTH</h1>
+
+    <button  class="home_login" onclick="openModal_login()">LOGIN</button>
+    <div id="myModal_login" class="closeModal_login">
+
+      <div class="signup" id="login">
+        <h2>Login Page</h2>
+        <p><Input>Username</Input></p>
+        <p><Input>Password</Input></p>
+         <a class="forget_password" href="https://en.wikipedia.org/wiki/Hanuman" 
+         target="_blank">Forget Password?</a>
+        </p>
+         <button>Login</button>
+        <p>Not a Member ?
+        <a class="signup_login" href="https://en.wikipedia.org/wiki/Hanuman" 
+        target="_blank">SignUp</a>
+        <span class="close_login" onclick="closeModal_login()">&times;</span>
+      </div>
+ 
+    </div>
+
+    <div class="home_matter1">
+      <p> <svg class="home_namaste" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#fff" height="30px" width="30px" version="1.1" id="Layer_1" viewBox="0 0 512.002 512.002" xml:space="preserve">
+        <g>
+          <g>
+            <path d="M483.197,425.03l-27.412-24.095c2.417-4.505,3.699-9.565,3.699-14.821c0-8.395-3.27-16.287-9.205-22.221    c-5.935-5.937-13.827-9.205-22.221-9.205c-0.355,0-0.707,0.014-1.06,0.026c0.011-0.354,0.026-0.706,0.026-1.061    c0-8.394-3.27-16.285-9.205-22.222c-5.936-5.936-13.828-9.204-22.222-9.204c-7.651,0-14.879,2.723-20.594,7.698l-20.813-18.296    c-13.591-11.947-20.479-29.813-18.425-47.79l6.649-58.213c3.075-26.922-1.106-54.245-12.092-79.015L278.454,9.661    c-3.141-7.079-10.625-10.903-18.2-9.297c-1.566,0.331-3.027,0.883-4.371,1.603c-1.342-0.722-2.801-1.276-4.365-1.608    c-7.528-1.595-14.976,2.231-18.115,9.31l-51.721,116.939c-10.986,24.77-15.167,52.092-12.093,79.015l6.649,58.213    c2.054,17.977-4.834,35.843-18.425,47.79l-23.689,20.823l-1.02-1.02c-5.936-5.936-13.828-9.204-22.222-9.204    c-8.394,0-16.287,3.27-22.221,9.204c-5.936,5.937-9.205,13.828-9.205,22.222c0,0.355,0.015,0.707,0.026,1.061    c-0.352-0.011-0.705-0.026-1.06-0.026c-8.394,0-16.287,3.269-22.221,9.204c-5.936,5.936-9.205,13.827-9.205,22.222    c0,6.52,1.982,12.733,5.644,17.966l-23.833,20.95c-3.515,3.089-3.859,8.444-0.771,11.957c1.675,1.907,4.015,2.88,6.367,2.88    c1.986,0,3.981-0.695,5.591-2.109l24.283-21.346l56.587,56.587l-20.88,25.111c-2.992,3.598-2.5,8.94,1.097,11.932    c1.583,1.316,3.503,1.958,5.414,1.958c2.43,0,4.844-1.04,6.52-3.056l20.595-24.769c4.692,2.685,10.02,4.124,15.57,4.124    c8.394,0,16.286-3.27,22.222-9.205c6.399-6.4,9.449-14.895,9.163-23.297c0.358,0.012,0.716,0.026,1.074,0.026    c8.048,0,16.096-3.063,22.222-9.189c5.936-5.937,9.205-13.828,9.205-22.222c0-8.395-3.269-16.287-9.205-22.222l-1.144-1.144    c0.242-0.229,0.473-0.473,0.691-0.735l36.097-43.43c6.815-8.184,12.312-17.33,16.395-27.079    c4.103,9.725,9.619,18.871,16.454,27.079l34.338,41.234l-4.077,4.077c-5.936,5.936-9.204,13.827-9.204,22.222    c0,8.394,3.27,16.285,9.204,22.222c6.127,6.127,14.174,9.189,22.222,9.189c0.358,0,0.716-0.014,1.074-0.026    c-0.285,8.403,2.764,16.898,9.165,23.298c6.127,6.127,14.174,9.189,22.222,9.189c6.728,0,13.452-2.149,19.058-6.432l22.319,27.067    c1.675,2.032,4.099,3.083,6.542,3.083c1.898,0,3.807-0.635,5.385-1.936c3.611-2.977,4.124-8.317,1.147-11.928l-23.172-28.1    l56.208-56.208l27.223,23.929c1.61,1.416,3.604,2.109,5.591,2.109c2.352,0,4.692-0.974,6.367-2.88    C487.056,433.473,486.712,428.119,483.197,425.03z M159.419,467.11c-2.735,2.735-6.372,4.242-10.239,4.242    c-3.867,0-7.504-1.506-10.239-4.241v-0.001l-70.759-70.759c-2.735-2.735-4.241-6.372-4.241-10.239    c0-3.868,1.506-7.505,4.241-10.239c2.735-2.735,6.372-4.242,10.239-4.242s7.504,1.506,10.239,4.242l42.455,42.454l28.304,28.304    c0.002,0.002,0.005,0.005,0.007,0.007C165.064,452.286,165.062,461.467,159.419,467.11z M191.88,434.648    c-5.645,5.647-14.83,5.648-20.478,0l-70.759-70.759c-2.734-2.734-4.241-6.371-4.241-10.239c0-3.867,1.506-7.504,4.242-10.239    c2.734-2.735,6.371-4.241,10.239-4.241s7.505,1.507,10.239,4.242l70.759,70.759c2.734,2.734,4.241,6.371,4.241,10.239    C196.122,428.277,194.615,431.913,191.88,434.648z M247.387,88.003c-21.561,23.786-34.568,51.107-37.632,79.255    c-0.609,5.592-0.837,11.303-0.679,16.97c0.128,4.597,3.895,8.237,8.465,8.237c0.079,0,0.16-0.001,0.241-0.003    c4.678-0.13,8.365-4.028,8.234-8.706c-0.137-4.901,0.061-9.835,0.586-14.664c2.339-21.484,11.015-39.663,20.784-53.891v172.677    c0,21.315-7.424,41.969-20.907,58.162l-35.75,43.014l-44.596-44.596l22.87-20.103c17.756-15.609,26.756-38.953,24.074-62.442    l-6.649-58.212c-2.733-23.927,0.984-48.209,10.75-70.23l50.21-113.517V88.003z M285.377,346.033    c-13.571-16.298-21.044-36.951-21.044-58.157l0.001-173.086c9.884,14.288,18.706,32.609,21.068,54.299    c0.526,4.833,0.724,9.768,0.586,14.663c-0.131,4.678,3.554,8.576,8.232,8.707c0.081,0.002,0.162,0.003,0.242,0.003    c4.569,0,8.336-3.64,8.465-8.236c0.159-5.665-0.07-11.373-0.679-16.971c-3.077-28.27-16.185-55.705-37.914-79.564V19.62    l50.495,113.858c9.763,22.013,13.479,46.296,10.746,70.221l-6.649,58.212c-2.683,23.49,6.316,46.832,24.074,62.441l19.93,17.519    l-44.205,44.205L285.377,346.033z M314.598,434.649c-2.734-2.735-4.241-6.373-4.241-10.239c0-3.868,1.506-7.505,4.241-10.239    l70.759-70.76c2.734-2.735,6.371-4.241,10.239-4.241c3.868,0,7.505,1.507,10.239,4.242s4.241,6.372,4.241,10.239    c0,3.868-1.506,7.505-4.241,10.239l-70.758,70.759C329.432,440.293,320.245,440.295,314.598,434.649z M438.296,396.352    c0.001,0-69.412,69.277-70.937,70.92c-5.262,5.671-14.711,5.426-20.298-0.163c-5.646-5.645-5.646-14.833,0-20.478l70.758-70.758    c2.823-2.823,6.531-4.235,10.239-4.235s7.416,1.412,10.239,4.235c2.735,2.734,4.241,6.371,4.241,10.239    C442.537,389.98,441.031,393.618,438.296,396.352z"/>
+          </g>
+        </g>
+        </svg>
+        HINDUISM: The Third largest religion on earth has a followers of more
+        than 1 Billion peoples. Hinduism as it is commonly known can be
+        subdivided into a number of major currents. Of the historical division
+        into six darsanas (philosophies), two schools, Vedanta and Yoga, are
+        currently the most prominent.Classified by primary deity or deities,
+        four major Hinduism modern currents are Shaivism (Shiva), Vaishnavism
+        (Vishnu), Shaktism (Devi) and Smartism (five deities treated as
+        equals). Other notable characteristics include a belief in the existence of ātman (Self),
+        reincarnation of one's ātman, and karma as well as a belief in dharma
+        (right way of living), although variation exists, with some not following these beliefs.
+      </p>
+</div>
+      <div class="home_god">
+        <img
+        class="home_img"
+          src="img/trinity.jpg"
+          alt="TRINITY"
+          width=100%;
+          height=100%;
+        /> 
+
+     
+        <P class="home_trinity">BRAHMA (CREATOR), VISHNU (PRESERVER) & SHIV (DESTROYER) - THE TRINITY</P>
+      </div>
+
+             <div class="home_map">
+            <img id="mapImage" 
+            class="home_imgmap" 
+              src="img/map.jpg"
+              alt="MAP"
+              width=100%;
+              height=100%;
+            />
+          </div>
+
+
+          <div class="accordion">
+
+ <div class="home_group1">
+  <svg class="home_important" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" >
+    <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m0-10.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.75c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.57-.598-3.75h-.152c-3.196 0-6.1-1.249-8.25-3.286zm0 13.036h.008v.008H12v-.008z" />
+  </svg>
+<a class="home_population" onclick="changeImage()">
+
+  HINDU POPULATION
+</a>
+     <svg class="home_important" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" >
+      <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m0-10.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.75c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.57-.598-3.75h-.152c-3.196 0-6.1-1.249-8.25-3.286zm0 13.036h.008v.008H12v-.008z" />
+    </svg>
+</div>
+   
+<div class="home_billion">
+ 
+  <div>Total numbers of Hindus in the world are around 1.2 Billion. The list includes are: </div>
+</div>
+
+<ol class="home_ol" id="home_ol" onclick="openModal()"> 
+        <li><h1>BHARAT ~ 110 Crore</h1> </li>
+        <li><h2>NEPAL ~ 2.9 Crore</h2></li>
+        <li><h3>BANGLADESH ~ 1.4 Crore</h3></li>
+        <li><h4>INDONESIA ~ 42 Lakh</h4></li>
+        <li><h5>PAKISTAN ~ 40 Lakh</h5></li>
+</ol>
+
+<div id="myModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img src="img/majorHindu.jpg" alt="Opened Image" style="max-width: 100%;">
+  </div>
+</div>
+
+
+<div class="item open">
+  
+  <div class="home_group2">
+       <div class="home_text">There are countries having Hindus in low numbers. Click the down arrow button.</div>
+    <btn class="home_btn btn--arrow">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="home_arrow">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5L12 21m0 0l-7.5-7.5M12 21V3" />
+      </svg> </btn> </div>
+      
+   
+      <ul class="hidden-box">
+        <li><h6>SRI LANKA ~ 31 Lakh</h6></li>
+        <li><h6>UNITED STATES ~ 25 Lakh</h6></li>
+        <li><h6>MALAYSIA ~ 20 Lakh</h6></li>
+        <li><h6>UNITED KINGDOM ~ 10 Lakh</h6></li>
+        <li><h6>MYANMAR ~ 9 Lakh</h6></li>
+      </ul>
+    </div>
+        </div>
+    
+
+    <div class="home_matter3"> 
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" 
+      stroke-width="1.5" width="25px" stroke="red" class="w-6 h-6">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0" />
+      </svg>
+                  <b>'Akshardham' </b>means the divine abode of God. It is hailed as an eternal place of devotion, purity and peace. Swaminarayan Akshardham at New Delhi is a Mandir – an abode of God, a Hindu house of worship, and a spiritual and cultural campus dedicated to devotion, learning and harmony. Timeless Hindu spiritual messages, vibrant devotional traditions and ancient architecture all are echoed in its art and architecture.The mandir is a humble tribute to Bhagwan Swaminarayan (1781- 1830), the avatars, devas and great sages of Hinduism.       
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" 
+                  stroke-width="1.5" width="25px" stroke="red" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0" />
+                  </svg>
+                  
+      </div>
+   
+     <div  class="home_aksardham">
+      
+      <img
+      class="home_img"
+        src="img/akshardham_temple.jpg"
+        alt="AKSHARDHAM TEMPLE"
+        width=100%;
+        height=100%;
+      />
+    </div>
+    
+     <div  class="home_angkor">
+      
+      <img
+        class="home_img2"
+          src="img/angkor_temple.jpg"
+          alt="ONGKOR TEMPLE"
+          width=100%;
+          height=100%;
+        />
+      </div>
+      <div class="home_matter4">
+        
+        <svg class="home_Shiv" onclick="openModal_Shiv()"
+        xmlns="http://www.w3.org/2000/svg" 
+        xmlns:xlink="http://www.w3.org/1999/xlink" 
+        fill="#fff" height="25px" width="25px" version="1.1" 
+        id="home_Shiv" viewBox="0 0 19.936 19.936" 
+        xml:space="preserve">
+          <g>
+            <path d="M13.027,3.906c0.136-0.093,0.377,0.146,0.661,0.146c0.286,0,0.239-0.26,0.229-0.49c-0.011-0.226-0.332-0.261-0.559-0.204   c-0.146,0.036-0.264,0.011-0.332-0.011l0.007-0.291l0.057-0.237c0.111,0.281,0.516,0.351,0.764,0.16   c0.245-0.194-0.093-0.709-0.248-1.157C13.45,1.371,13.559,0.83,13.559,0.83s-0.211,0.508-0.188,0.91   c0.021,0.407,0.279,0.799,0.145,0.899c-0.134,0.102-0.338-0.113-0.372-0.324C13.11,2.101,13.212,1.91,13.212,1.91L12.942,0   l-0.259,1.91c0,0,0.065,0.012,0.021,0.371c-0.043,0.358-0.447,0.448-0.437,0.293c0.013-0.158,0.315-0.562,0.237-1.046   c-0.079-0.483-0.293-0.651-0.293-0.651s0.18,0.336,0.168,0.662c-0.011,0.326-0.2,0.619-0.347,0.934   c-0.148,0.312,0.057,0.529,0.325,0.572c-0.144,0.088-0.162,0.347-0.14,0.527c0.025,0.184,0.604,0.277,0.604,0.277   s-0.226,0.237-0.248,0.466c-0.022,0.228,0.112,0.525,0.057,0.74c-0.037,0.142-0.441,0.271-0.718,0.344   c-0.161-0.104-0.302-0.188-0.331-0.218c-0.067-0.065,0-0.426-0.271-0.832c-0.268-0.407-0.314-0.495-0.336-0.808   c-0.023-0.315,0.112-0.586-0.023-0.877c-0.133-0.293-0.247-0.476-0.247-0.476s0.203-0.132,0.067-0.289   c-0.135-0.159,0-0.36-0.225-0.473c-0.225-0.113-0.201-0.404-0.201-0.404s-0.135-0.313-0.247-0.293   C9.987,0.754,9.782,0.776,9.782,0.955c0,0.18-0.067,0.313-0.136,0.403C9.58,1.451,9.424,1.651,9.47,1.789   c0.001,0.01,0.007,0.026,0.009,0.039C9.414,1.895,9.326,2.022,9.408,2.11c0.021,0.024,0.049,0.039,0.077,0.052   C9.482,2.168,9.48,2.178,9.476,2.182C9.41,2.248,9.212,2.577,9.166,2.846C9.119,3.117,9.152,3.403,9.13,3.629   c-0.021,0.227-0.021,0.99-0.27,1.147C8.615,4.933,8.21,5.002,8.166,4.551C8.12,4.103,8.547,3.99,8.457,3.629   C8.365,3.27,8.141,3.226,7.963,3.181C7.782,3.136,7.58,3.226,7.671,3.291c0.088,0.069,0.36,0.315,0.27,0.608   c-0.093,0.293-0.068,0.675,0.042,0.9c0.113,0.225,0.36,0.338,0.36,0.338S7.782,5.158,7.556,5.563   C7.333,5.968,7.422,6.481,7.333,6.642C7.244,6.799,6.927,7.519,6.927,7.519s0.018-0.461-0.064-0.427   C6.827,7.104,6.697,7.215,6.655,7.121C6.552,6.897,6.516,6.319,6.342,6.304C6.097,6.283,5.917,6.642,6.03,7.34   c0.111,0.695,0.38,0.99,0.515,1.123c0.133,0.136,0.541,0.516,0.674,0.472C7.354,8.89,7.693,8.507,7.781,8.171   c0.091-0.338,0.45-1.238,0.45-1.238s0.36,0.904,0.295,1.312c-0.069,0.403-0.533,1.002-0.505,2.241   c0.019,0.766-0.017,1.91,0.074,2.678c0.09,0.764,0,1.57,0.045,1.818c0.017,0.098,0.034,0.176,0.049,0.24   c-0.036-0.004-0.062-0.006-0.071-0.01c-0.136-0.051-0.201-0.488-0.251-0.59c-0.053-0.102-0.118,0.049-0.139,0.287   c-0.014,0.236-0.231,0.641-0.471,1.281c-0.217,0.588-0.588,2.873-0.646,3.248C6.542,19.452,6.5,19.459,6.5,19.459   c-0.184,0.061-0.289,0.285-0.312,0.477h7.663c-0.021-0.117-0.034-0.217-0.034-0.273c0-0.203-0.069-0.186-0.187-0.27   c-0.119-0.086-0.337-0.051-0.776-0.17c-0.015-0.002-0.03-0.006-0.046-0.01l0.145-10.334c0.044-0.049,0.082-0.088,0.11-0.123   c0.136-0.157,0.226-0.204,0.205-0.383c-0.025-0.181,0.112-0.449-0.069-0.539c-0.074-0.037-0.157-0.041-0.233-0.037l0.055-3.885   C13.022,3.91,13.026,3.908,13.027,3.906z M7.822,5.676C7.656,5.91,7.509,6.408,7.509,6.408s0.023-0.576,0.19-0.834   c0.166-0.255,0.7-0.302,0.7-0.302S7.988,5.44,7.822,5.676z M9.356,4.129C9.311,4.25,9.233,4.351,9.233,4.351s0.104-0.68,0.066-0.99   C9.268,3.05,9.29,2.339,9.646,2.372c0,0-0.29,0.276-0.258,0.789C9.424,3.672,9.399,4.006,9.356,4.129z M12.618,19.167   c-0.012,0-0.021-0.004-0.034-0.006c0-0.449-0.004-1.18-0.013-1.455c-0.02-0.404-0.289-0.994-0.489-1.178   c-0.201-0.188-0.271-1.99-0.337-2.193c-0.027-0.078-0.076-0.035-0.131,0.059c0.049-0.744,0.141-1.875,0.124-2.15   c-0.022-0.406-0.022-0.654-0.022-0.654l0.338-0.07l-0.54-1.479l0.135-0.16c0,0-0.404-0.854-0.404-1.326   c0-0.471,0.358-1.281,0.358-1.281s0.182,1.123,0.227,1.415c0.041,0.29,0.288,0.628,0.515,0.608c0.118-0.014,0.27-0.118,0.413-0.237   L12.618,19.167z M12.773,7.787c-0.025-0.009-0.052-0.022-0.069-0.041c-0.089-0.113-0.156-1.554-0.269-1.845   c-0.033-0.09-0.12-0.186-0.225-0.274c0.209-0.082,0.464-0.189,0.598-0.26L12.773,7.787z"/>
+          </g>
+          </svg>
+
+          <div id="myModal_Shiv" class="closeModal_Shiv">
+            <div class="modal_Shiv">
+              <span class="close_Shiv" onclick="closeModal_Shiv()">&times;</span>
+              <img src="img/Shiv.jpg" alt="Shiv Image" style="max-width: 100%;">
+            </div>
+          </div>
+          
+
+       
+          <b>Angkor Wat </b>("City/Capital of Temples") is a temple complex in Cambodia and is the largest religious monument/Hindu Temple in the world, on a site measuring 162.6 hectares (402 acres). Originally constructed as a Hindu temple dedicated to the god Vishnu for the Khmer Empire by King Suryavarman II during the 12th century.</div>
+
+
+          <div class="carousel">
+
+            <button class="home_arrow2" onclick="toggleImagesLeft()">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+               stroke="black" class="home_arroww">
+                 <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+               </svg> </button>
+               
+            <img class="home_hanuman-img" id="homeHanuman" src="/img/hanuman.jpg"
+              alt="LORD HANUMAN"
+              height="200px"
+              width="150px"/>
+              
+              <img  id="homeGanesh" src="/img/ganesh.jpg"
+             class="hidden"
+              alt="LORD GANESH"
+              height="200px"
+              width="150px"/>
+
+              <img  id="homeKali" src="/img/kali.jpg"
+              class="hidden"
+               alt="LORD KALI"
+               height="200px"
+               width="150px"/>
+
+               <img  id="homeRam" src="/img/ram.jpg"
+               class="hidden"
+                alt="LORD RAM"
+                height="200px"
+                width="150px"/>
+
+                <img  id="homeBrahma" src="/img/brahma.jpg"
+                class="hidden"
+                 alt="LORD BRAHMA"
+                 height="200px"
+                 width="150px"/>
+
+                 <img  id="homeBrahma" src="/img/brahma.jpg"
+                 class="hidden"
+                  alt="LORD BRAHMA"
+                  height="200px"
+                  width="150px"/>
+
+                  <img  id="homeBrahma" src="/img/brahma.jpg"
+                  class="hidden"
+                   alt="LORD BRAHMA"
+                   height="200px"
+                   width="150px"/>
+
+                   <img  id="homeBrahma" src="/img/brahma.jpg"
+                   class="hidden"
+                    alt="LORD BRAHMA"
+                    height="200px"
+                    width="150px"/>
+
+                    <img  id="homeBrahma" src="/img/brahma.jpg"
+                    class="hidden"
+                     alt="LORD BRAHMA"
+                     height="200px"
+                     width="150px"/>
+
+                     <img  id="homeBrahma" src="/img/brahma.jpg"
+                     class="hidden"
+                      alt="LORD BRAHMA"
+                      height="200px"
+                      width="150px"/>
+          
+            <div class="home_hanuman-text" id="homeHanumanText">
+              <h5>"Lord Hanuman (Sanskrit: हनुमान्), is one of the central characters of the Hindu epic Ramayana. 
+                He is an ardent devotee of Rama and one of the Chiranjivis.
+                 Hanuman is regarded to be the son of the wind-god Vayu, 
+                 who in several stories played a direct role in Hanuman's birth, 
+                 and considered to be an incarnation of Shiva in Shaivism."</h5>
+              <a class="home_text2" href="https://en.wikipedia.org/wiki/Hanuman" 
+              target="_blank">Source : Wikipedia</a>
+           </div>
+                    
+           <div id="homeGaneshText">           
+            <h5>"Lord Ganesh (Sanskrit: गणेश), also known as Ganapati, 
+              Vinayaka, and Pillaiyar, is one of the most worshipped 
+              deities among Hindus. His depictions are found throughout India.
+              Devotion to Ganesha is widely diffused and extends to Jains 
+              and Buddhists in South & South East Asia Region."</h5>
+            <a class="home_text2" href="https://en.wikipedia.org/wiki/Ganesha" 
+            target="_blank">Source : Wikipedia</a>
+         </div>
+
+         <div id="homeKaliText">           
+          <h5>"Lord Kali (Sanskrit: काली), also referred to as Mahakali, 
+            Bhadrakali, and Kalika is a Hindu Goddess who is considered 
+            to be the goddess of ultimate power, time, destruction and 
+            change in Shaktism. In this tradition, she is considered as 
+            a ferocious form of goddess Adi Shakti, the supreme of all 
+            powers, or the ultimate reality."</h5>
+          <a class="home_text2" href="https://en.wikipedia.org/wiki/Kali" 
+          target="_blank">Source : Wikipedia</a>
+       </div>
+
+       <div id="homeRamText">           
+        <h5>"Lord Ram (Sanskrit: राम), is a major deity in Hinduism. 
+          He is the 7th and one of the most popular avatars of Vishnu. 
+          In Rama-centric traditions of Hinduism, he is considered the 
+          Supreme Being."</h5>
+        <a class="home_text2" href="https://en.wikipedia.org/wiki/Rama" 
+        target="_blank">Source : Wikipedia</a>
+     </div>
+
+         <div id="homeBrahmaText">           
+          <h5>"Brahma (Sanskrit: ब्रह्मा) is a Hindu god, referred to as 
+            "the Creator" within the Trimurti, the trinity of supreme 
+            divinity that includes Vishnu and Shiva. He is associated 
+            with creation, knowledge, and the Vedas. Brahma is prominently 
+            mentioned in creation legends."</h5>
+       
+          <a class="home_text2" href="https://en.wikipedia.org/wiki/Brahma" 
+          target="_blank">Source : Wikipedia</a>
+       </div>
+
+
+                <button class="home_arrow3" onclick="toggleImagesRight()">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" 
+                stroke-width="1.5" stroke="black" class="home_arroww">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+              </svg> </button>
+
+          
+      <div class="dots">
+        <button class="dot dot--fill">&nbsp;</button>
+        <button class="dot">&nbsp;</button>
+        <button class="dot">&nbsp;</button>
+        <button class="dot">&nbsp;</button>
+        <button class="dot">&nbsp;</button>
+                     </div>
+
+            </div>
+          
+            <table>
+
+              <thead>
+                <tr>
+                  <th class="td">RELIGION</th>      <th class="td">HINDUISM</th>
+                  <th class="td">SIKHISM</th>      <th class="td">JAINISM</th>
+                  <th class="td">BUDDHISM</th>      <th class="td">ISLAM</th>
+                  <th class="td">CHRISTIANITY</th>      <th class="td">JUDAISM</th>
+                </tr>
+              </thead>
+                
+              <tbody>
+                <tr>
+                  <th class="td1">ORIGIN TIME (YEARS OLD)</th><td class="td1">4500 YO</td>
+            <td class="td1">500 YO</td><td class="td1">2500 YO</td>
+            <td class="td1">2500 YO</td><td class="td1">1500 YO</td>
+            <td class="td1">2000 YO</td><td class="td1">3000 YO</td>
+              </tr>
+            
+              <tr>
+                <th class="td">POPULATION (IN CRORE)</th>    <td class="td">110 CR</td>
+                <td class="td">2.5 CR</td>    <td class="td">0.50 CR</td>
+                <td class="td">40 CR</td>    <td class="td">200 CR</td>
+                <td class="td">300 CR</td>    <td class="td">1.5 CR</td>
+                </tr>
+                  
+              <tr>
+                <th class="td">COUNTRIES (MAJORITY)</th>    <td class="td">03</td>
+                <td class="td">00</td>    <td class="td">00</td>
+                <td class="td">07</td>    <td class="td">50</td>
+                <td class="td">158</td>    <td class="td">01</td>
+               </tr>
+                </tbody>
+              
+              </table>
+
+          <div class="home_aside">
+
+<p>MORE ⇨</p>
+   <a href="index.html">HOME</a>
+   <a href="https://www.hinduamerican.org/blog/5-things-to-know-about-ayurveda-indias-ancient-medical-system" target="_blank">AYURVEDA</a>
+   <a href="https://www.britannica.com/topic/Hinduism" target="_blank">HISTORY</a>
+   <a href="https://www.sentinelassam.com/life/science-and-reincarnation-in-hinduism-551448#:~:text=Hinduism%20is%20a%20practical%20combination,the%20sources%20of%20modern%20mathematics." target="_blank">SCIENCE</a>
+   <a href="https://www.lotussculpture.com/hindu-gods-indian-gods-brahman-how-many.html#:~:text=The%20Hindu%20gods%3B%20Shiva%2C%20Parvati,feel%20this%20unknowable%20God%2C%20Brahman." target="_blank">LORD</a>
+   <a href="https://www.learnreligions.com/overview-of-hindu-temples-1770647" target="_blank">TEMPLE</a>
+  </div>
+
+  
+  <div class="pagination">
+
+    <P>PAGES ►</P> 
+
+ <button class="pagination_button"> 
+   <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+ width="20px" stroke="currentColor" class="pagination_arrow">
+ <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+</svg></button>
+
+      <a class="page" href="index.html" target="_blank">1</a>
+      <a class="page" href="ayurveda.html" target="_blank">2</a>
+      <a class="page" href="history.html" target="_blank">3</a>
+      <a class="page" href="science.html" target="_blank">4</a>
+      <a class="page" href="lord.html" target="_blank">5</a>
+      <a class="page" href="#" target="_blank">....</a>
+      <a class="page" href="temple.html" target="_blank">6</a>
+   
+      <button class="pagination_button"> 
+       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" 
+         width="20px" stroke-width="1.5" stroke="currentColor" class="pagination_arrow">
+         <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+       </svg></button>
+</div>
+
+</div>
+<script src="script.js"></script>
+        </body>
+
+  <footer class="footer">Copyright @2023 by DSR (Khushnood Welayat Siddiqui)</footer>
+</html>

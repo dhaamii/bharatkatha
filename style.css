@@ -1,0 +1,217 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  color: white;
+}
+
+.home_body {
+  background-image: url("img/background.jpg");
+  display: grid;
+  margin-top: 25px;
+  grid-template-columns: 150px 1fr 1fr 1fr 1fr 150px;
+  grid-template-rows: repeat (16 1fr);
+  justify-items: center;
+  align-items: center;
+}
+
+.home_img {
+  border-radius: 50px;
+}
+
+.home_om {
+  grid-column: 1/2;
+  grid-row: 1/2;
+}
+
+.home_login {
+  color: black;
+}
+
+.home_ultimate {
+  font-size: 40px;
+  grid-column: 2/6;
+  grid-row: 1/2;
+  box-shadow: 20px 20px 10px rgba(0, 0, 0, 0.692);
+  border-radius: 5px;
+  color: #1864ab;
+}
+
+.home_matter1 {
+  grid-column: 1/3;
+  grid-row: 2/3;
+  font-family: arial;
+  font-size: 16px;
+  margin: 5px 5px;
+}
+
+.home_god {
+  grid-column: 3/7;
+  grid-row: 2/3;
+  margin: 5px 5px;
+}
+
+.home_trinity {
+  font-family: bold;
+  margin-left: 100px;
+  margin-bottom: 25px;
+  text-shadow: 2px 0px 0px;
+  font-size: 20px;
+}
+
+.home_map {
+  grid-column: 1/4;
+  grid-row: 3/4;
+  margin: 5px 5px;
+}
+
+.home_imgmap {
+  border-radius: 200px;
+}
+
+.home_matter3 {
+  grid-column: 1/4;
+  grid-row: 4/5;
+  margin: 55px 5px 60px 5px;
+  justify-items: center;
+  align-self: start;
+}
+
+.home_aksardham {
+  grid-column: 4/7;
+  grid-row: 4/5;
+  margin: 5px 5px;
+  align-self: start;
+}
+
+.home_img2 {
+  border-radius: 10%;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.891);
+}
+
+.home_angkor {
+  grid-column: 1/5;
+  grid-row: 4/6;
+  margin: 250px 180px 50px 10px;
+}
+
+.home_matter4 {
+  grid-column: 4/7;
+  grid-row: 5/6;
+  margin: 10px 5px 100px 125px;
+  color: #ffffff;
+}
+
+a:link {
+  background-color: orange;
+  border-radius: 5px;
+}
+a:hover {
+  background-color: #f04a00;
+  border-radius: 5px;
+}
+
+a:visited {
+  color: black;
+}
+
+a:active {
+  color: white;
+}
+
+.home_aside {
+  grid-column: 1/7;
+  grid-row: 13/14;
+  margin-top: 100px;
+  display: flex;
+  gap: 100px;
+  align-items: center;
+}
+
+.footer {
+  grid-column: 1/7;
+  grid-row: 15/16;
+  background-color: white;
+  width: 100%;
+  font-size: 10px;
+  color: blue;
+  margin-top: 10px;
+}
+
+.image-container {
+  position: relative;
+}
+
+.hidden {
+  display: none;
+}
+
+.absolute-position {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.signup p,
+.signup u,
+.signup h2 {
+  margin: 10px;
+  padding: 8px;
+  color: black;
+  border: 100px;
+}
+
+.signup button {
+  font-weight: bold;
+  color: red;
+  width: 100px;
+  border-radius: 25%;
+}
+
+.signup {
+  margin: 200px;
+  border-radius: 5%;
+  text-align: center;
+  border-width: 5px;
+  border-color: white;
+  background-color: white;
+}
+
+.closeModal_login,
+.modal,
+.closeModal_Shiv {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(4px);
+  background-color: rgba(214, 214, 214, 0.8);
+}
+.modal-content,
+.modal_Shiv,
+.modal_login {
+  margin: 15% auto;
+  padding: 5px;
+  max-width: 800px;
+  background-color: #fefefe;
+  position: relative;
+}
+
+.close,
+.close_Shiv,
+.close_login {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 50px;
+  font-weight: bold;
+  color: #e31010;
+  cursor: pointer;
+}
+
+li:hover h6 {
+  font-size: 24px;
+}
